@@ -1,5 +1,11 @@
-[填補機 (Fill The Earth)](https://github.com/unoya/minecraft_modpatch/wiki/%E5%A1%AB%E8%A3%9C%E6%A9%9F)
+## Wiki 瀏覽方法:
+## 請在畫面右側的 Page 區段裡, 點擊你想要瀏覽的頁面即可.
 
-自動撿取 (Gather Item)
+**填補機 (Fill The Earth)**
+功能: 在圓半徑128格以內, 只要有出現模組內定的方塊類型, 就置換成泥土來填滿.
 
-精煉加倍 (Smelting doubled)
+**自動撿取 (Gather Item)**
+功能: 當玩家距離掉落地面的道具 5 格以內時, 該道具會自動吸引到玩家的位置.
+
+**精煉加倍 (Smelting doubled)**
+功能: 當熔爐在冶煉模組內定的道具時, 會隨機增加產量.

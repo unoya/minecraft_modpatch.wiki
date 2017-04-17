@@ -12,3 +12,6 @@ My Minecraft Mods 無云的自製模組簡略說明
 
 - **精煉加倍 (Smelting doubled)**
 <br>功能: 當熔爐在冶煉模組內定的道具時, 會隨機增加產量.
+
+- **傳送站 (Transfer Station)**
+<br>功能: 在同一個世界裡, 可在多對一的位置進行往返.

@@ -32,3 +32,6 @@ My Minecraft Mods 無云的自製模組簡略說明
 
 - **大容量單體倉庫 (Big Storage)**
 <br>功能: 雖然只能儲存一種道具, 但是堆疊量不再是64個!
+
+- **附魔複製機 (Enchant Decomposition)**
+<br>功能: 抽取已有的附魔屬性, 再複製到新道具身上.
